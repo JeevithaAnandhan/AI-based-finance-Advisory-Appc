@@ -1,0 +1,41 @@
+name: personal_finance_app
+description: A beautiful personal finance advisor app with impressive UI and animations.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # UI & Charts  
+  cupertino_icons: ^1.0.6
+  fl_chart: ^0.64.0
+  animated_text_kit: ^4.2.2
+  lottie: ^3.1.2
+  google_fonts: ^6.2.1
+  
+  # Utilities
+  intl: ^0.19.0
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Code Generation
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+  
+  # Linting
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
